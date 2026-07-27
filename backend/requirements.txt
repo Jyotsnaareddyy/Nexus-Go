@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+celery
+redis
+psycopg2-binary
+sqlalchemy
+neo4j==5.10.0
+qdrant-client==1.6.4
+qdrant-client
+langgraph
