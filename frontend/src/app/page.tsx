@@ -6,7 +6,7 @@ export default function Dashboard() {
         <header className="flex justify-between items-center pb-6 border-b border-neutral-800/50">
           <div>
             <h1 className="text-4xl font-extrabold tracking-tight bg-gradient-to-br from-blue-400 via-indigo-400 to-purple-500 bg-clip-text text-transparent drop-shadow-sm">
-              ForgeIQ
+              Nexus Go
             </h1>
             <p className="text-neutral-400 mt-2 text-sm font-medium">Engineering Intelligence Platform</p>
           </div>

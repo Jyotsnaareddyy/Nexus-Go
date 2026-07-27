@@ -16,7 +16,7 @@ from core.vector import vector_store
 # Ensure tables exist
 Base.metadata.create_all(bind=engine)
 
-app = FastAPI(title="ForgeIQ API", description="Backend for ForgeIQ Engineering Intelligence Platform")
+app = FastAPI(title="Nexus Go API", description="Backend for Nexus Go Engineering Intelligence Platform")
 
 class RepoRequest(BaseModel):
     url: str
@@ -87,7 +87,7 @@ def clone_and_scan(repo_url: str, repo_id: int):
 
 @app.get("/")
 def read_root():
-    return {"status": "ok", "message": "Welcome to ForgeIQ API"}
+    return {"status": "ok", "message": "Welcome to Nexus Go API"}
 
 @app.post("/api/scan")
 def trigger_scan(req: RepoRequest, background_tasks: BackgroundTasks, db: Session = Depends(get_db)):

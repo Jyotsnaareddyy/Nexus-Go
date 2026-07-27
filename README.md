@@ -1,11 +1,11 @@
-# ForgeIQ: The Engineering Intelligence Platform
+# Nexus Go: The Engineering Intelligence Platform
 
 > *"The operating system that understands the health, evolution, and future of your software."*
 
-## What is ForgeIQ?
-ForgeIQ is an advanced Engineering Intelligence Platform that goes beyond traditional code quality tools. Modern repositories contain much more than just code—they contain architecture decisions, commit history, pull requests, issues, deployment pipelines, and hidden technical debt. 
+## What is Nexus Go?
+Nexus Go is an advanced Engineering Intelligence Platform that goes beyond traditional code quality tools. Modern repositories contain much more than just code—they contain architecture decisions, commit history, pull requests, issues, deployment pipelines, and hidden technical debt. 
 
-Developers and Engineering Managers usually have to inspect each of these separately across GitHub, Jira, CI/CD tools, and static analyzers. ForgeIQ solves this fragmentation by building a complete, intelligent layer over your software repository. It combines static analysis, architecture reasoning, repository history, AI insights, engineering metrics, and predictive analytics into a single unified dashboard.
+Developers and Engineering Managers usually have to inspect each of these separately across GitHub, Jira, CI/CD tools, and static analyzers. Nexus Go solves this fragmentation by building a complete, intelligent layer over your software repository. It combines static analysis, architecture reasoning, repository history, AI insights, engineering metrics, and predictive analytics into a single unified dashboard.
 
 ## Who is this for?
 - **Engineering Managers & Tech Leads:** To quickly understand the true health of a repository, track technical debt, and assess release risk before merging code.

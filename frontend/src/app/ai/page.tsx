@@ -4,7 +4,7 @@ import { Bot, Send, User, Sparkles, Code2, ShieldAlert } from 'lucide-react';
 
 export default function AIConsultantPage() {
   const [messages, setMessages] = useState([
-    { role: 'assistant', content: "Hello! I am your ForgeIQ Engineering Consultant. I've analyzed your repository architecture, dependencies, and commit history. How can I help you improve your codebase today?" }
+    { role: 'assistant', content: "Hello! I am your Nexus Go Engineering Consultant. I've analyzed your repository architecture, dependencies, and commit history. How can I help you improve your codebase today?" }
   ]);
   const [input, setInput] = useState("");
   const [isTyping, setIsTyping] = useState(false);

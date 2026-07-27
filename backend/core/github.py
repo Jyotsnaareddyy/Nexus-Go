@@ -3,7 +3,7 @@ from datetime import datetime, timedelta
 
 def get_headers():
     # In a real app, we return {"Authorization": f"Bearer {token}"}
-    return {"User-Agent": "ForgeIQ"}
+    return {"User-Agent": "Nexus Go"}
 
 def fetch_recent_commits(owner: str, repo: str, days: int = 30):
     if owner == "unknown": return []

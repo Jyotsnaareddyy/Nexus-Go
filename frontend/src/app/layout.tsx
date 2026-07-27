@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ForgeIQ - Engineering Intelligence",
+  title: "Nexus Go - Engineering Intelligence",
   description: "The operating system that understands the health, evolution, and future of your software.",
 };
 

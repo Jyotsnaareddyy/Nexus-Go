@@ -30,7 +30,7 @@ export default function Sidebar() {
           <div className="w-8 h-8 rounded-lg bg-indigo-500/20 border border-indigo-500/30 flex items-center justify-center">
             <span className="text-indigo-400">IQ</span>
           </div>
-          ForgeIQ
+          Nexus Go
         </h1>
       </div>
       

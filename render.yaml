@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: forgeiq-backend
+    name: nexus-go-backend
     env: docker
     dockerfilePath: backend/Dockerfile
     envVars:
@@ -12,12 +12,12 @@ services:
         sync: false
   
   - type: web
-    name: forgeiq-frontend
+    name: nexus-go-frontend
     env: docker
     dockerfilePath: frontend/Dockerfile
     envVars:
       - key: NEXT_PUBLIC_API_URL
         fromService:
           type: web
-          name: forgeiq-backend
+          name: nexus-go-backend
           envVarKey: RENDER_EXTERNAL_URL

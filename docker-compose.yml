@@ -2,9 +2,9 @@ services:
   postgres:
     image: postgres:15
     environment:
-      POSTGRES_USER: forgeiq
+      POSTGRES_USER: nexus-go
       POSTGRES_PASSWORD: password
-      POSTGRES_DB: forgeiq_db
+      POSTGRES_DB: nexus-go_db
     ports:
       - "5432:5432"
     volumes:

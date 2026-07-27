@@ -5,7 +5,7 @@ from qdrant_client.http.models import Distance, VectorParams, PointStruct
 
 QDRANT_URL = os.getenv("QDRANT_URL", "localhost")
 QDRANT_PORT = int(os.getenv("QDRANT_PORT", 6333))
-COLLECTION_NAME = "forgeiq_code"
+COLLECTION_NAME = "nexus-go_code"
 
 try:
     from sentence_transformers import SentenceTransformer

@@ -4,7 +4,7 @@ from datetime import datetime
 import os
 
 # We will temporarily use sqlite for testing if DATABASE_URL is not set
-DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./forgeiq.db")
+DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./nexus-go.db")
 
 Base = declarative_base()
 
